@@ -14,7 +14,7 @@ import matplotlib.pyplot as plt
 from matplotlib.figure import Figure
 from PIL import Image
 
-import CODE_SupplFig2_Benchmarking_Workstation__by_extraction_mode as workstation
+workstation = import_module("CODE_VIZ-FUTURE_Benchmarking_Workstation__by_extraction_mode")
 import CODE_SupplFig1_WallclockTimeOverview_Beocat as suppl2_beocat
 import CODE_Figure4_WallclockTimeOverview_Workstation as figure5
 import CODE_Figure5_Benchmarking_Workstation__by_dataset as by_dataset

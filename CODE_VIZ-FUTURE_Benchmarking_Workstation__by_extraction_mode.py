@@ -264,7 +264,7 @@ def main():
         "-o",
         "--output-prefix",
         type=Path,
-        default=Path("pub_artifacts/SupplFig2_Benchmarking_Workstation__by_extraction_mode"),
+        default=Path("pub_artifacts/VIZ-FUTURE_Benchmarking_Workstation__by_extraction_mode"),
     )
     parser.add_argument("--dpi", type=int, default=300, help="Export resolution (minimum: 300 dpi).")
     args = parser.parse_args()

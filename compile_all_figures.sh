@@ -63,8 +63,8 @@ echo ""
 
 # Suppl. Figure 1
 echo "Compiling supplemental figure 1 ..."
-run_figure "./VIZ_SupplFig2_Benchmarking_Workstation__by_extraction_mode/SupplFig2_Benchmarking_Workstation__by_extraction_mode" \
-  python CODE_SupplFig2_Benchmarking_Workstation__by_extraction_mode.py \
+run_figure "./VIZ_VIZ-FUTURE_Benchmarking_Workstation__by_extraction_mode/VIZ-FUTURE_Benchmarking_Workstation__by_extraction_mode" \
+  python CODE_VIZ-FUTURE_Benchmarking_Workstation__by_extraction_mode.py \
   --input-csv ./input_data/DATA_Benchmarking_on_Workstation__2026_11_24.csv
 echo ""
 

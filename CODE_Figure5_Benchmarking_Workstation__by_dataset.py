@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import math
+from importlib import import_module
 from pathlib import Path
 from textwrap import fill
 
@@ -28,13 +29,12 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.ticker import FuncFormatter, LogLocator, NullFormatter
 
-from CODE_SupplFig2_Benchmarking_Workstation__by_extraction_mode import (
-    DATASETS,
-    MODES,
-    add_row_labels,
-    dataset_color,
-    load_metrics,
-)
+workstation = import_module("CODE_VIZ-FUTURE_Benchmarking_Workstation__by_extraction_mode")
+DATASETS = workstation.DATASETS
+MODES = workstation.MODES
+add_row_labels = workstation.add_row_labels
+dataset_color = workstation.dataset_color
+load_metrics = workstation.load_metrics
 from figure_export_helper import (
     TYPOGRAPHY,
     add_bottom_legend,
